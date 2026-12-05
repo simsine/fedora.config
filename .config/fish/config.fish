@@ -15,6 +15,7 @@ alias cat="bat -p"
 alias grep="rg"
 alias sudo="sudo-rs"
 alias visudo="visudo-rs"
+alias cd="z"
 
 # Env variables
 set NVM_DIR $HOME/.nvm

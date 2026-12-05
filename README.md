@@ -79,16 +79,18 @@
 - podman
 - nginx
 - uv
+- bat
+- eza
+- atuin
+- zoxide (z)
+- ripgrep (rg)
+- atuin
 
 ### - Cargo - 
-- zoxide (z)
-- fzf
-- eza
-- bat
-- ripgrep (rg)
 - bacon
-- systemctl-tui
-- atuin
+- systemfd
+- zola
+- kanidm_tools
 
 ## Non-free packages
 
