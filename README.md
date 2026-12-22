@@ -89,6 +89,7 @@
 - systemfd
 - zola
 - kanidm_tools
+- just-lsp
 
 ## Non-free packages
 
