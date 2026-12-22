@@ -29,7 +29,6 @@
 ## - Apps -
 
 ### - Flatpak -
-- https://github.com/hrkfdn/ncspot
 - org.pulseaudio.pavucontrol
 - org.gnome.seahorse.Application
 - md.obsidian.Obsidian
@@ -44,7 +43,6 @@
 - org.gimp.GIMP
 - org.gnome.Boxes
 - org.libreoffice.LibreOffice
-- 
 
 ### - DNF -
 - qbittorrent

@@ -49,7 +49,7 @@
 	"telemetry.telemetryLevel": "error",
 	"dev.containers.executeInWSL": true,
 	"python.experiments.enabled": false,
-	"python.useEnvironmentsExtension": false, // Temp
+	"python.useEnvironmentsExtension": true, // Temp
 	
 	// scm settings
 	"scm.repositories.selectionMode": "single",
@@ -98,5 +98,7 @@
 
 	"python-envs.terminal.autoActivationType": "shellStartup",
 	"python-envs.terminal.showActivateButton": true,
-	"claudeCode.preferredLocation": "panel",
+	"[just]": {
+		"editor.defaultFormatter": "nefrob.vscode-just-syntax"
+	},
 }
